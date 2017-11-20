@@ -1,0 +1,26 @@
+## **Objective**
+
+The project **Flights** aims to register and show flights of a air company with their respectives date and times, departures and arrivals, pilot's and aircraft names.
+
+***
+
+## **Entity Model and Relationship**
+
+The picture 01 shows the diagram of the **Flights**, where we can see all relationship between the tables of the database.
+
+//TODO Put the image here
+
+***
+
+**System Archteture**
+
+This project was developed with the language Java 8, Spring Boot, Spring Data, Postgre SQL, Tomcat 8, Angular 1.6.0 and Bootstrap.
+
+***
+
+**Use Case Diagram**
+
+As you can see in the picture 2, the sistem allows the user to register pilots, airplanes, flights, see a list with all the flights and search by flights.
+
+![](https://drive.google.com/open?id=1f106qneJ4s0I-hS5JJhH5i2Iu5qor60G)
+
