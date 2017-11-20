@@ -12,15 +12,15 @@ The picture 01 shows the diagram of the **Flights**, where we can see all relati
 
 ***
 
-**System Archteture**
+## **System Archteture**
 
 This project was developed with the language Java 8, Spring Boot, Spring Data, Postgre SQL, Tomcat 8, Angular 1.6.0 and Bootstrap.
 
 ***
 
-**Use Case Diagram**
+## **Use Case Diagram**
 
 As you can see in the picture 2, the sistem allows the user to register pilots, airplanes, flights, see a list with all the flights and search by flights.
 
-![](https://drive.google.com/open?id=1f106qneJ4s0I-hS5JJhH5i2Iu5qor60G)
+![](https://lh4.googleusercontent.com/2_KNUU1Z-p1HIGFlE_S2lZUCNr-2jFh3wNg6BP4bIQ0nPLf2AvKuIM1GSrucqvQGSx_Lk1wL-_f4R_hl1diM=w1366-h662)
 
