@@ -8,7 +8,7 @@ The project **Flights** aims to register and show flights of a air company with 
 
 The picture 01 shows the diagram of the **Flights**, where we can see all relationship between the tables of the database.
 
-//TODO Put the image here
+![](https://lh5.googleusercontent.com/HmAvUjOdlZuFLeEhTg85YbXFK8P2iax1LR_yRgRoh5Y4z2-Th7o8amd5geRnTpUkBY4vfWu3VkQKqUJWxPfz=w1600-h745)
 
 ***
 
