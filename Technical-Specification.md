@@ -22,5 +22,5 @@ This project was developed with the language Java 8, Spring Boot, Spring Data, P
 
 As you can see in the picture 2, the sistem allows the user to register pilots, airplanes, flights, see a list with all the flights and search by flights.
 
-![](https://lh4.googleusercontent.com/2_KNUU1Z-p1HIGFlE_S2lZUCNr-2jFh3wNg6BP4bIQ0nPLf2AvKuIM1GSrucqvQGSx_Lk1wL-_f4R_hl1diM=w1366-h662)
+![](https://lh5.googleusercontent.com/rp87XJdFB4UeGQv-Puw3Ret8wUzGMKykfSYvkLX5DH1Mc4Nt9Cz9Z-RZvh-2E7CL0Yp7JRBIDkHJ56fcSbga=w1600-h745)
 
