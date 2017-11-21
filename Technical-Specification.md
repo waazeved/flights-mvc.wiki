@@ -14,7 +14,7 @@ The picture 01 shows the diagram of the **Flights**, where we can see all relati
 
 ## **System Archteture**
 
-This project was developed with the language Java 8, Spring Boot, Spring Data, Mockito, Postgre SQL, Tomcat 8, Angular 1.6.0 and Bootstrap, Eclipse Oxygen, Lombok.
+This project was developed with the language Java 8, Spring Boot, Spring Data, Mockito, Postgre SQL, Tomcat 8, Angular 1.6.0 and Bootstrap, Maven, Eclipse Oxygen, Lombok.
 
 ***
 
